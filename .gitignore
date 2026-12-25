@@ -1,0 +1,5 @@
+# only the finished site (docs) is ever published; sources, photos and tools stay on this computer
+*
+!.gitignore
+!docs
+!docs/**
